@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    background-color: rgb(13, 13, 102);
+    color: white;
+    font-family: sans-serif;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    width: 300px;
+    font-size: 25px;
+    border-radius: 7px;
+    padding: 5px;
+
+}
+h1{
+    font-size: 48px;
+}
